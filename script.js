@@ -79,7 +79,7 @@ const CJK_LANGS = ["cn", "jp", "vn"];
 const TRANSLATIONS = {
   en: {
     "name-title": "Robert Veres",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "github",
     "linkedin-link": "linkedin",
     "essay-link": "essays",
@@ -89,7 +89,7 @@ const TRANSLATIONS = {
   },
   hu: {
     "name-title": "Veres Róbert",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "github",
     "linkedin-link": "linkedin",
     "essay-link": "esszék",
@@ -109,7 +109,7 @@ const TRANSLATIONS = {
   },
   jp: {
     "name-title": "ベレス・ロバート",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "ギットハブ",
     "linkedin-link": "リンクトイン",
     "essay-link": "エッセイ",
@@ -119,7 +119,7 @@ const TRANSLATIONS = {
   },
   vn: {
     "name-title": "Veres Robert",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "github",
     "linkedin-link": "linkedin",
     "essay-link": "bài luận",
@@ -129,7 +129,7 @@ const TRANSLATIONS = {
   },
   ru: {
     "name-title": "Роберт Верес",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "гитхаб",
     "linkedin-link": "linkedin",
     "essay-link": "эссе",
@@ -139,7 +139,7 @@ const TRANSLATIONS = {
   },
   es: {
     "name-title": "Roberto Veres",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "github",
     "linkedin-link": "linkedin",
     "essay-link": "ensayos",
@@ -149,7 +149,7 @@ const TRANSLATIONS = {
   },
   de: {
     "name-title": "Robert Veres",
-    "email-caption": "me [@] robertveres.com",
+    "email-caption": "me [@] rveres.com",
     "github-link": "github",
     "linkedin-link": "linkedin",
     "essay-link": "aufsätze",
