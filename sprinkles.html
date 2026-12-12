@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="lol: list of links" />
+    <title>sprinkles: juicy words</title>
+    <link rel="stylesheet" href="./styles/lol.css" />
+</head>
+
+<body>
+    <a href="/" class="home-link">home</a>
+    <h1>sprinkles: juicy words</h1>
+    <p>Good writing should flow like water--carrying you with a story, an agenda, a perspective. It shouldn't be
+        overbearing or pretentious; frequently, those who attempt to write in such a fashion are hiding an underlying
+        insecurity or lack of skill. But once in a while, we all enjoy some "sprinkles": juicy words in flowing prose
+        that pique our interest and prompt us to pull out the dictionary. These sprinkles, when well placed, are worth
+        collecting. The following list is my "sprinkle storage."</p>
+    <ul id="list">loading...</ul>
+
+    <div class="footer-wrapper">
+        <p id="copyright-text" class="copyright">
+            © 2026 Robert Veres.
+        </p>
+    </div>
+
+    <script>
+        const RAW_URL =
+            "https://gist.githubusercontent.com/rveres/532aac6b6e1872cf2abb16884d3a5128/raw/lol.txt";
+        const url = RAW_URL + "?t=" + Date.now();
+
+        fetch(url, {cache: "no-store"})
+            .then(r => r.text())
+            .then(text => {
+                document.getElementById("list").innerHTML =
+                    text
+                        .split("\n")
+                        .filter(Boolean)
+                        .map(line => {
+                            const clean = line.replace(/^-\s*/, "");
+                            return `<li>${linkify(clean)}</li>`;
+                        })
+                        .join("");
+            });
+    </script>
+</body>
+
+</html>
